@@ -13,3 +13,18 @@ Create a simple calculator that:
 ### ✅ Example
 
 If a user inputs:
+First number: 10
+Second number: 5
+Operation: +
+
+The output will be:
+10 + 5 = 15.0
+
+
+## 🚀 How to Run
+
+1. Make sure Python is installed on your system.
+2. Open your terminal or command prompt.
+3. Run the script:
+   ```bash
+   python calculator.py
